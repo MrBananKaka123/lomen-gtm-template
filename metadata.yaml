@@ -1,0 +1,5 @@
+homepage: "https://lomenanalytics.com/?utm_source=gtm-gallery&utm_medium=referral&utm_campaign=launch-directories"
+documentation: "https://lomenanalytics.com/docs"
+versions:
+  - sha: 6e5bf48caddd1da6f76acc89fe1c03bd9421719e
+    changeNotes: First version.
